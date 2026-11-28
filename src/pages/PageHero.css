@@ -1,0 +1,53 @@
+.page-hero {
+  position: relative;
+  min-height: 45vh;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 3.5rem;
+  color: var(--white);
+  background-size: cover;
+  background-position: center;
+}
+
+.page-hero--facilities {
+  background-image: url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600&q=80');
+}
+
+.page-hero--rooms {
+  background-image: url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1600&q=80');
+}
+
+.page-hero--contact {
+  background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600&q=80');
+}
+
+.page-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10, 26, 47, 0.85), rgba(10, 26, 47, 0.4));
+}
+
+.page-hero__content {
+  position: relative;
+  z-index: 2;
+}
+
+.page-hero__content h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 6vw, 3.75rem);
+  margin-bottom: 0.75rem;
+  letter-spacing: 2px;
+}
+
+.page-hero__content p {
+  max-width: 480px;
+  opacity: 0.9;
+  font-size: 1.05rem;
+}
+
+.facilities-grid,
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
